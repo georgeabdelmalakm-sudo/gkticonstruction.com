@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GKTI Construction</title>
+<meta name="claude:search" content="A one-page website for GKTI Construction. Visitors can call the company, see that it does interior and exterior residential and commercial work, and reach its social media pages. Bold safety-yellow design with a tape-measure stripe.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9ebe8;--ink:#17242b;--hi:#ffc61a;--hiink:#17242b;--line:#17242b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121c22;--ink:#eef1ee;--line:#5d727d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121c22;--ink:#eef1ee;--line:#5d727d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 1.1rem/1.55 Barlow,Arial,sans-serif}
+header{background:var(--hi);color:var(--hiink);padding:3rem 1.25rem 2.5rem}
+.w{max-width:44rem;margin:0 auto}
+h1{font:800 clamp(3.5rem,17vw,8rem)/.88 "Barlow Condensed","Arial Narrow",sans-serif}
+header p{margin-top:1rem;font-weight:600;font-size:1.25rem;max-width:30rem}
+.tape{height:22px;background:var(--hi) repeating-linear-gradient(90deg,#17242b 0 2px,transparent 2px 12px) top/100% 9px no-repeat;border-bottom:3px solid #17242b}
+main{padding:2.5rem 1.25rem}
+h2{font:800 2.2rem/1 "Barlow Condensed","Arial Narrow",sans-serif;margin-bottom:.75rem}
+a{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.1rem .5rem;border-bottom:2px solid var(--line);color:inherit;text-decoration:none;font:800 1.9rem "Barlow Condensed","Arial Narrow",sans-serif}
+a span{font:400 1rem Barlow,Arial,sans-serif;align-self:center}
+a:hover,a:focus-visible{background:var(--hi);color:var(--hiink)}
+a.call{display:inline-block;background:#17242b;color:#fff;border:0;padding:.8rem 1.25rem}
+a.call:hover,a.call:focus-visible{background:#fff;color:#17242b}
+#note{min-height:1.6em;margin-top:.75rem}
+footer{padding:0 1.25rem 2rem;font-size:1rem}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>GKTI<br>Construction</h1><p>Interior and exterior construction for homes and businesses.</p><p><a class="call" href="tel:+12018447335">Call (201) 844-7335</a></p></div></header>
+<div class="tape"></div>
+<main class="w">
+<h2>What we do</h2>
+<p><strong>Interior construction</strong> and <strong>exterior construction</strong>, both residential and commercial.</p>
+<h2 style="margin-top:2.5rem">Find us online</h2>
+<!-- Replace each # with the real page address, e.g. https://www.facebook.com/yourpage -->
+<a href="#" target="_blank" rel="noopener">Facebook <span>Project photos and updates</span></a>
+<a href="#" target="_blank" rel="noopener">Instagram <span>Before-and-after shots</span></a>
+<a href="#" target="_blank" rel="noopener">TikTok <span>Videos from the job site</span></a>
+<p id="note" role="status"></p>
+</main>
+<footer class="w">GKTI Construction, <a href="tel:+12018447335" style="display:inline;font:inherit;border:0;padding:0;text-decoration:underline">(201) 844-7335</a></footer>
+<script>
+document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('note').textContent='This link hasn’t been added yet.'}));
+</script>
+</body>
+</html>
